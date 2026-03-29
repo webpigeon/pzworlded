@@ -801,7 +801,7 @@ bool CompositeLayerGroup::orderedCellsAt3(const QPoint &pos, OrderedCellsTempora
             for (int i = 0; i < buildingCells.size(); i++) {
                 TilePlusLayer& cell = buildingCells[i];
                 int p = cell.mLayerName.indexOf(QLatin1Char('_')) + 1; // strip N_ level prefix
-                QStringRef layerNameWithoutPrefix = cell.mLayerName.midRef(p);
+                QString layerNameWithoutPrefix = cell.mLayerName.mid(p);
                 if (suppress || !layerNameWithoutPrefix.startsWith(sFloor)) {
                     cell.mHideIfVisible = subMapLayer.mSubMap;
                     suppress = true;
@@ -829,7 +829,7 @@ bool CompositeLayerGroup::orderedCellsAt3(const QPoint &pos, OrderedCellsTempora
             bool bKeepFloors = true;
             for (TilePlusLayer &cell : cellMapCells) {
                 int p = cell.mLayerName.indexOf(QLatin1Char('_')) + 1; // strip N_ level prefix
-                QStringRef layerNameWithoutPrefix = cell.mLayerName.midRef(p);
+                QString layerNameWithoutPrefix = cell.mLayerName.mid(p);
                 if (!bKeepFloors || !layerNameWithoutPrefix.startsWith(sFloor)) {
                     cell.mHideIfVisible = buildingCells.first().mSubMap;
                     bKeepFloors = false;
@@ -888,7 +888,7 @@ bool CompositeLayerGroup::orderedCellsAt3(const QPoint &pos, OrderedCellsTempora
             } else {
                 // This is NOT correct, but better than nothing when .tiles files aren't available.
                 int p = cell.mLayerName.indexOf(QLatin1Char('_')) + 1; // strip N_ level prefix
-                QStringRef layerNameWithoutPrefix = cell.mLayerName.midRef(p);
+                QString layerNameWithoutPrefix = cell.mLayerName.mid(p);
                 isFloor = layerNameWithoutPrefix == sFloor;
                 isWall = layerNameWithoutPrefix.startsWith(QStringLiteral("Walls"));
                 isOther = (isFloor || isWall) == false;
@@ -2445,7 +2445,7 @@ static Tile *parseTileDescription(const QString &tileName,
     if (n < 0)
         return 0;
     QString tilesetName = tileName.mid(0, n);
-    int tileID = tileName.midRef(n + 1).toInt();
+    int tileID = tileName.mid(n + 1).toInt();
     foreach (Tileset *ts, tilesets) {
         if (ts->name() == tilesetName) { // FIXME: file-name not tileset-name!!!
             if (tileID < ts->tileCount())

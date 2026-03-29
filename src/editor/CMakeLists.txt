@@ -296,4 +296,4 @@ target_link_libraries ( editor PRIVATE libtiled lua QuaZip::QuaZip Qt6::Core Qt6
 
 target_include_directories( editor PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} )
 target_compile_definitions( editor PRIVATE QT_NO_CAST_FROM_ASCII QT_NO_CAST_TO_ASCII ZOMBOID WORLDED )
-
+INSTALL(TARGETS editor DESTINATION ".")

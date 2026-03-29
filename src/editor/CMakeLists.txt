@@ -1,298 +1,310 @@
+cmake_minimum_required( VERSION 3.16 )
 
-qt_add_executable( editor
-basegraphicsscene.cpp
-basegraphicsscene.h
-basegraphicsview.cpp
-basegraphicsview.h
-bmpblender.cpp
-bmpblender.h
-bmptotmxconfirmdialog.cpp
-bmptotmxconfirmdialog.h
-bmptotmxconfirmdialog.ui
-bmptotmx.cpp
-bmptotmxdialog.cpp
-bmptotmxdialog.h
-bmptotmxdialog.ui
-bmptotmx.h
-BuildingEditor/building.cpp
-BuildingEditor/buildingfloor.cpp
-BuildingEditor/buildingfloor.h
-BuildingEditor/buildingfurniturefile.cpp
-BuildingEditor/buildingfurniturefile.h
-BuildingEditor/building.h
-BuildingEditor/buildingmap.cpp
-BuildingEditor/buildingmap.h
-BuildingEditor/buildingobjects.cpp
-BuildingEditor/buildingobjects.h
-BuildingEditor/buildingreader.cpp
-BuildingEditor/buildingreader.h
-BuildingEditor/buildingroomdef.cpp
-BuildingEditor/buildingroomdef.h
-BuildingEditor/buildingtemplates.cpp
-BuildingEditor/buildingtemplates.h
-BuildingEditor/buildingtiles.cpp
-BuildingEditor/buildingtilesfile.cpp
-BuildingEditor/buildingtilesfile.h
-BuildingEditor/buildingtiles.h
-BuildingEditor/buildingtmx.cpp
-BuildingEditor/buildingtmx.h
-BuildingEditor/buildingwriter.cpp
-BuildingEditor/buildingwriter.h
-BuildingEditor/furnituregroups.cpp
-BuildingEditor/furnituregroups.h
-BuildingEditor/roofhiding.cpp
-BuildingEditor/roofhiding.h
-celldocument.cpp
-celldocument.h
-cellscene.cpp
-cellscene.h
-cellview.cpp
-cellview.h
-chunkmap.cpp
-chunkmap.h
-clipboard.cpp
-clipboard.h
-colorbutton.cpp
-colorbutton.h
-copypastedialog.cpp
-copypastedialog.h
-copypastedialog.ui
-defaultsfile.cpp
-defaultsfile.h
-document.cpp
-document.h
-documentmanager.cpp
-documentmanager.h
-exportlotsprogressdialog.cpp
-exportlotsprogressdialog.h
-exportlotsprogressdialog.ui
-filesystemwatcher.cpp
-filesystemwatcher.h
-fromtodialog.cpp
-fromtodialog.h
-fromtodialog.ui
-generatelotsdialog.cpp
-generatelotsdialog.h
-generatelotsdialog.ui
-generatelotsfailuredialog.cpp
-generatelotsfailuredialog.h
-generatelotsfailuredialog.ui
-gotodialog.cpp
-gotodialog.h
-gotodialog.ui
-InGameMap/clipper.cpp
-InGameMap/ingamemapcell.cpp
-InGameMap/ingamemapcell.h
-InGameMap/ingamemapdock.cpp
-InGameMap/ingamemapdock.h
-InGameMap/ingamemapfeaturegenerator.cpp
-InGameMap/ingamemapfeaturegenerator.h
-InGameMap/ingamemapimagedialog.cpp
-InGameMap/ingamemapimagedialog.h
-InGameMap/ingamemapimagedialog.ui
-InGameMap/ingamemapimagepyramidwindow.cpp
-InGameMap/ingamemapimagepyramidwindow.h
-InGameMap/ingamemapimagepyramidwindow.ui
-InGameMap/ingamemappropertiesform.cpp
-InGameMap/ingamemappropertiesform.h
-InGameMap/ingamemappropertiesform.ui
-InGameMap/ingamemappropertydialog.cpp
-InGameMap/ingamemappropertydialog.h
-InGameMap/ingamemappropertydialog.ui
-InGameMap/ingamemapreader.cpp
-InGameMap/ingamemapreader.h
-InGameMap/ingamemapscene.cpp
-InGameMap/ingamemapscene.h
-InGameMap/ingamemapundo.cpp
-InGameMap/ingamemapundo.h
-InGameMap/ingamemapwriterbinary.cpp
-InGameMap/ingamemapwriterbinary.h
-InGameMap/ingamemapwriter.cpp
-InGameMap/ingamemapwriter.h
-layersdock.cpp
-layersdock.h
-layersmodel.cpp
-layersmodel.h
-loadthumbnailsdialog.cpp
-loadthumbnailsdialog.h
-loadthumbnailsdialog.ui
-lootwindow.cpp
-lootwindow.h
-lootwindow.ui
-lotfilesmanager256.cpp
-lotfilesmanager256.h
-lotfilesmanager.cpp
-lotfilesmanager.h
-lotpackwindow.cpp
-lotpackwindow.h
-lotpackwindow.ui
-lotsdock.cpp
-lotsdock.h
-luatable.cpp
-luatable.h
-luatablewriter.cpp
-luatablewriter.h
-luawriter.cpp
-luawriter.h
-main.cpp
-mainwindow.cpp
-mainwindow.h
-mainwindow.ui
-mapbuildings.cpp
-mapbuildings.h
-mapcomposite.cpp
-mapcomposite.h
-mapimagemanager.cpp
-mapimagemanager.h
-mapmanager.cpp
-mapmanager.h
-mapsdock.cpp
-mapsdock.h
-navigation/chunkdatafile256.cpp
-navigation/chunkdatafile256.h
-navigation/chunkdatafile.cpp
-navigation/chunkdatafile.h
-navigation/isochunk256.cpp
-navigation/isochunk256.h
-navigation/isochunk.cpp
-navigation/isochunk.h
-navigation/isogridsquare256.cpp
-navigation/isogridsquare256.h
-navigation/isogridsquare.cpp
-navigation/isogridsquare.h
-newworlddialog.cpp
-newworlddialog.h
-newworlddialog.ui
-objectgroupsdialog.cpp
-objectgroupsdialog.h
-objectgroupsdialog.ui
-objectsdock.cpp
-objectsdock.h
-objecttypesdialog.cpp
-objecttypesdialog.h
-objecttypesdialog.ui
-pngbuildingdialog.cpp
-pngbuildingdialog.h
-pngbuildingdialog.ui
-pngzonesdialog.cpp
-pngzonesdialog.h
-pngzonesdialog.ui
-preferences.cpp
-preferencesdialog.cpp
-preferencesdialog.h
-preferencesdialog.ui
-preferences.h
-progress.cpp
-progress.h
-properties.cpp
-propertiesdialog.ui
-propertiesdock.cpp
-propertiesdock.h
-propertiesview.ui
-propertydefinitionsdialog.cpp
-propertydefinitionsdialog.h
-propertyenumdialog.cpp
-propertyenumdialog.h
-propertyenumdialog.ui
-resizeworlddialog.cpp
-resizeworlddialog.h
-resizeworlddialog.ui
-road.cpp
-road.h
-roadsdock.cpp
-roadsdock.h
-sceneoverlay.cpp
-sceneoverlay.h
-scenetools.cpp
-scenetools.h
-searchdock.cpp
-searchdock.h
-searchdock.ui
-shortcut/actionmanager.cpp
-shortcut/actionmanager.h
-shortcut/keyboardshortcutfile.cpp
-shortcut/keyboardshortcutfile.h
-shortcut/keyboardshortcutwindow.cpp
-shortcut/keyboardshortcutwindow.h
-shortcut/keyboardshortcutwindow.ui
-shortcut/shortcuteditordelegate.cpp
-shortcut/shortcuteditordelegate.h
-shortcut/shortcuteditormodel.cpp
-shortcut/shortcuteditormodel.h
-shortcut/shortcuteditorwidget.cpp
-shortcut/shortcuteditorwidget.h
-simplefile.cpp
-simplefile.h
-singleton.h
-spawntooldialog.cpp
-spawntooldialog.h
-spawntooldialog.ui
-templatesdialog.cpp
-templatesdialog.h
-templatesdialog.ui
-threads.cpp
-threads.h
-thumbnailsettingsfile.cpp
-thumbnailsettingsfile.h
-thumbnailsettingsmgr.cpp
-thumbnailsettingsmgr.h
-tiledeffile.cpp
-tiledeffile.h
-tiledeftextfile.cpp
-tiledeftextfile.h
-tilemetainfomgr.cpp
-tilemetainfomgr.h
-tilesetmanager.cpp
-tilesetmanager.h
-tilesetstxtfile.cpp
-tilesetstxtfile.h
-tmxtobmp.cpp
-tmxtobmpdialog.cpp
-tmxtobmpdialog.h
-tmxtobmpdialog.ui
-tmxtobmp.h
-toolmanager.cpp
-toolmanager.h
-undodock.cpp
-undodock.h
-undoredo.cpp
-undoredo.h
-unknowncolorsdialog.cpp
-unknowncolorsdialog.h
-unknowncolorsdialog.ui
-waterflow.cpp
-waterflow.h
-worldcell.cpp
-worldcell.h
-worldcellobject.cpp
-worldconstants.h
-world.cpp
-worlddocument.cpp
-worlddocument.h
-world.h
-worldproperties.h
-worldreader.cpp
-worldreader.h
-worldscene.cpp
-worldscene.h
-worldview.cpp
-worldview.h
-worldwriter.cpp
-worldwriter.h
-writeroomtonesdialog.cpp
-writeroomtonesdialog.h
-writeroomtonesdialog.ui
-writespawnpointsdialog.cpp
-writespawnpointsdialog.h
-writespawnpointsdialog.ui
-writeworldobjectsdialog.cpp
-writeworldobjectsdialog.h
-writeworldobjectsdialog.ui
-zoomable.cpp
-zoomable.h
+project( pzworlded LANGUAGES CXX )
+set ( CMAKE_BUILD_TYPE Release )
+
+find_package( Qt6 REQUIRED COMPONENTS Core Gui Widgets OpenGLWidgets )
+
+qt_add_resources( editor_res
+    editor.qrc
+    breeze/breeze.qrc
 )
 
-target_link_libraries ( editor PRIVATE libtiled lua QuaZip::QuaZip Qt6::Core Qt6::Widgets Qt6::OpenGLWidgets qtlockedfile )
+qt_add_executable( editor
+    basegraphicsscene.cpp
+    basegraphicsscene.h
+    basegraphicsview.cpp
+    basegraphicsview.h
+    bmpblender.cpp
+    bmpblender.h
+    bmptotmxconfirmdialog.cpp
+    bmptotmxconfirmdialog.h
+    bmptotmxconfirmdialog.ui
+    bmptotmx.cpp
+    bmptotmxdialog.cpp
+    bmptotmxdialog.h
+    bmptotmxdialog.ui
+    bmptotmx.h
+    BuildingEditor/building.cpp
+    BuildingEditor/buildingfloor.cpp
+    BuildingEditor/buildingfloor.h
+    BuildingEditor/buildingfurniturefile.cpp
+    BuildingEditor/buildingfurniturefile.h
+    BuildingEditor/building.h
+    BuildingEditor/buildingmap.cpp
+    BuildingEditor/buildingmap.h
+    BuildingEditor/buildingobjects.cpp
+    BuildingEditor/buildingobjects.h
+    BuildingEditor/buildingreader.cpp
+    BuildingEditor/buildingreader.h
+    BuildingEditor/buildingroomdef.cpp
+    BuildingEditor/buildingroomdef.h
+    BuildingEditor/buildingtemplates.cpp
+    BuildingEditor/buildingtemplates.h
+    BuildingEditor/buildingtiles.cpp
+    BuildingEditor/buildingtilesfile.cpp
+    BuildingEditor/buildingtilesfile.h
+    BuildingEditor/buildingtiles.h
+    BuildingEditor/buildingtmx.cpp
+    BuildingEditor/buildingtmx.h
+    BuildingEditor/buildingwriter.cpp
+    BuildingEditor/buildingwriter.h
+    BuildingEditor/furnituregroups.cpp
+    BuildingEditor/furnituregroups.h
+    BuildingEditor/roofhiding.cpp
+    BuildingEditor/roofhiding.h
+    celldocument.cpp
+    celldocument.h
+    cellscene.cpp
+    cellscene.h
+    cellview.cpp
+    cellview.h
+    chunkmap.cpp
+    chunkmap.h
+    clipboard.cpp
+    clipboard.h
+    colorbutton.cpp
+    colorbutton.h
+    copypastedialog.cpp
+    copypastedialog.h
+    copypastedialog.ui
+    defaultsfile.cpp
+    defaultsfile.h
+    document.cpp
+    document.h
+    documentmanager.cpp
+    documentmanager.h
+    exportlotsprogressdialog.cpp
+    exportlotsprogressdialog.h
+    exportlotsprogressdialog.ui
+    filesystemwatcher.cpp
+    filesystemwatcher.h
+    fromtodialog.cpp
+    fromtodialog.h
+    fromtodialog.ui
+    generatelotsdialog.cpp
+    generatelotsdialog.h
+    generatelotsdialog.ui
+    generatelotsfailuredialog.cpp
+    generatelotsfailuredialog.h
+    generatelotsfailuredialog.ui
+    gotodialog.cpp
+    gotodialog.h
+    gotodialog.ui
+    InGameMap/clipper.cpp
+    InGameMap/ingamemapcell.cpp
+    InGameMap/ingamemapcell.h
+    InGameMap/ingamemapdock.cpp
+    InGameMap/ingamemapdock.h
+    InGameMap/ingamemapfeaturegenerator.cpp
+    InGameMap/ingamemapfeaturegenerator.h
+    InGameMap/ingamemapimagedialog.cpp
+    InGameMap/ingamemapimagedialog.h
+    InGameMap/ingamemapimagedialog.ui
+    InGameMap/ingamemapimagepyramidwindow.cpp
+    InGameMap/ingamemapimagepyramidwindow.h
+    InGameMap/ingamemapimagepyramidwindow.ui
+    InGameMap/ingamemappropertiesform.cpp
+    InGameMap/ingamemappropertiesform.h
+    InGameMap/ingamemappropertiesform.ui
+    InGameMap/ingamemappropertydialog.cpp
+    InGameMap/ingamemappropertydialog.h
+    InGameMap/ingamemappropertydialog.ui
+    InGameMap/ingamemapreader.cpp
+    InGameMap/ingamemapreader.h
+    InGameMap/ingamemapscene.cpp
+    InGameMap/ingamemapscene.h
+    InGameMap/ingamemapundo.cpp
+    InGameMap/ingamemapundo.h
+    InGameMap/ingamemapwriterbinary.cpp
+    InGameMap/ingamemapwriterbinary.h
+    InGameMap/ingamemapwriter.cpp
+    InGameMap/ingamemapwriter.h
+    layersdock.cpp
+    layersdock.h
+    layersmodel.cpp
+    layersmodel.h
+    loadthumbnailsdialog.cpp
+    loadthumbnailsdialog.h
+    loadthumbnailsdialog.ui
+    lootwindow.cpp
+    lootwindow.h
+    lootwindow.ui
+    lotfilesmanager256.cpp
+    lotfilesmanager256.h
+    lotfilesmanager.cpp
+    lotfilesmanager.h
+    lotpackwindow.cpp
+    lotpackwindow.h
+    lotpackwindow.ui
+    lotsdock.cpp
+    lotsdock.h
+    luatable.cpp
+    luatable.h
+    luatablewriter.cpp
+    luatablewriter.h
+    luawriter.cpp
+    luawriter.h
+    main.cpp
+    mainwindow.cpp
+    mainwindow.h
+    mainwindow.ui
+    mapbuildings.cpp
+    mapbuildings.h
+    mapcomposite.cpp
+    mapcomposite.h
+    mapimagemanager.cpp
+    mapimagemanager.h
+    mapmanager.cpp
+    mapmanager.h
+    mapsdock.cpp
+    mapsdock.h
+    navigation/chunkdatafile256.cpp
+    navigation/chunkdatafile256.h
+    navigation/chunkdatafile.cpp
+    navigation/chunkdatafile.h
+    navigation/isochunk256.cpp
+    navigation/isochunk256.h
+    navigation/isochunk.cpp
+    navigation/isochunk.h
+    navigation/isogridsquare256.cpp
+    navigation/isogridsquare256.h
+    navigation/isogridsquare.cpp
+    navigation/isogridsquare.h
+    newworlddialog.cpp
+    newworlddialog.h
+    newworlddialog.ui
+    objectgroupsdialog.cpp
+    objectgroupsdialog.h
+    objectgroupsdialog.ui
+    objectsdock.cpp
+    objectsdock.h
+    objecttypesdialog.cpp
+    objecttypesdialog.h
+    objecttypesdialog.ui
+    pngbuildingdialog.cpp
+    pngbuildingdialog.h
+    pngbuildingdialog.ui
+    pngzonesdialog.cpp
+    pngzonesdialog.h
+    pngzonesdialog.ui
+    preferences.cpp
+    preferencesdialog.cpp
+    preferencesdialog.h
+    preferencesdialog.ui
+    preferences.h
+    progress.cpp
+    progress.h
+    properties.cpp
+    propertiesdialog.ui
+    propertiesdock.cpp
+    propertiesdock.h
+    propertiesview.ui
+    propertydefinitionsdialog.cpp
+    propertydefinitionsdialog.h
+    propertyenumdialog.cpp
+    propertyenumdialog.h
+    propertyenumdialog.ui
+    resizeworlddialog.cpp
+    resizeworlddialog.h
+    resizeworlddialog.ui
+    road.cpp
+    road.h
+    roadsdock.cpp
+    roadsdock.h
+    sceneoverlay.cpp
+    sceneoverlay.h
+    scenetools.cpp
+    scenetools.h
+    searchdock.cpp
+    searchdock.h
+    searchdock.ui
+    shortcut/actionmanager.cpp
+    shortcut/actionmanager.h
+    shortcut/keyboardshortcutfile.cpp
+    shortcut/keyboardshortcutfile.h
+    shortcut/keyboardshortcutwindow.cpp
+    shortcut/keyboardshortcutwindow.h
+    shortcut/keyboardshortcutwindow.ui
+    shortcut/shortcuteditordelegate.cpp
+    shortcut/shortcuteditordelegate.h
+    shortcut/shortcuteditormodel.cpp
+    shortcut/shortcuteditormodel.h
+    shortcut/shortcuteditorwidget.cpp
+    shortcut/shortcuteditorwidget.h
+    simplefile.cpp
+    simplefile.h
+    singleton.h
+    spawntooldialog.cpp
+    spawntooldialog.h
+    spawntooldialog.ui
+    templatesdialog.cpp
+    templatesdialog.h
+    templatesdialog.ui
+    threads.cpp
+    threads.h
+    thumbnailsettingsfile.cpp
+    thumbnailsettingsfile.h
+    thumbnailsettingsmgr.cpp
+    thumbnailsettingsmgr.h
+    tiledeffile.cpp
+    tiledeffile.h
+    tiledeftextfile.cpp
+    tiledeftextfile.h
+    tilemetainfomgr.cpp
+    tilemetainfomgr.h
+    tilesetmanager.cpp
+    tilesetmanager.h
+    tilesetstxtfile.cpp
+    tilesetstxtfile.h
+    tmxtobmp.cpp
+    tmxtobmpdialog.cpp
+    tmxtobmpdialog.h
+    tmxtobmpdialog.ui
+    tmxtobmp.h
+    toolmanager.cpp
+    toolmanager.h
+    undodock.cpp
+    undodock.h
+    undoredo.cpp
+    undoredo.h
+    unknowncolorsdialog.cpp
+    unknowncolorsdialog.h
+    unknowncolorsdialog.ui
+    waterflow.cpp
+    waterflow.h
+    worldcell.cpp
+    worldcell.h
+    worldcellobject.cpp
+    worldconstants.h
+    world.cpp
+    worlddocument.cpp
+    worlddocument.h
+    world.h
+    worldproperties.h
+    worldreader.cpp
+    worldreader.h
+    worldscene.cpp
+    worldscene.h
+    worldview.cpp
+    worldview.h
+    worldwriter.cpp
+    worldwriter.h
+    writeroomtonesdialog.cpp
+    writeroomtonesdialog.h
+    writeroomtonesdialog.ui
+    writespawnpointsdialog.cpp
+    writespawnpointsdialog.h
+    writespawnpointsdialog.ui
+    writeworldobjectsdialog.cpp
+    writeworldobjectsdialog.h
+    writeworldobjectsdialog.ui
+    zoomable.cpp
+    zoomable.h
+    ${editor_res}
+)
+
+target_link_libraries ( editor PRIVATE libtiled qtlockedfile lua QuaZip::QuaZip Qt6::Core Qt6::Widgets Qt6::OpenGLWidgets )
 
 target_include_directories( editor PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} )
 target_compile_definitions( editor PRIVATE QT_NO_CAST_FROM_ASCII QT_NO_CAST_TO_ASCII ZOMBOID WORLDED )
